@@ -1,0 +1,83 @@
+==============================================
+        CPU Scheduling Simulation
+   Priority Scheduling with tie-breaking
+==============================================
+Enter the number of processes: 6
+
+--- Process 1 of 6 ---
+  Process ID   : P1
+  Arrival Time : 0
+  Burst Time   : 6
+  Priority     : 3
+
+--- Process 2 of 6 ---
+  Process ID   : P2
+  Arrival Time : 1
+  Burst Time   : 4
+  Priority     : 1
+
+--- Process 3 of 6 ---
+  Process ID   : P3
+  Arrival Time : 2
+  Burst Time   : 3
+  Priority     : 3
+
+--- Process 4 of 6 ---
+  Process ID   : P4
+  Arrival Time : 3
+  Burst Time   : 5
+  Priority     : 2
+
+--- Process 5 of 6 ---
+  Process ID   : P5
+  Arrival Time : 4
+  Burst Time   : 2
+  Priority     : 1
+
+--- Process 6 of 6 ---
+  Process ID   : P6
+  Arrival Time : 5
+  Burst Time   : 4
+  Priority     : 3
+
+Priority convention:
+  1) Smaller number = higher priority
+  2) Larger number  = higher priority
+Choose (1-2): 1
+
+Tie-breaking algorithm for processes with EQUAL priority:
+  1) RR   - Round Robin (preemptive, time quantum q)
+  2) SJF  - Shortest Job First (non-preemptive)
+  3) SRTF - Shortest Remaining Time First (preemptive)
+Choose (1-3): 1
+Enter the time quantum q: 2
+
+==============================================
+                  RESULTS
+==============================================
+Priority     : smaller number = higher priority
+Tie-breaking : Round Robin (q = 2)
+
+1) Sequence of served processes:
+   P1 -> P2 -> P5 -> P4 -> P1 -> P3 -> P6 -> P1 -> P3 -> P6 -> P1
+
+2) Gantt Chart:
+   +------+------+------+------+------+------+------+------+------+------+------+
+   |  P1  |  P2  |  P5  |  P4  |  P1  |  P3  |  P6  |  P1  |  P3  |  P6  |  P1  |
+   +------+------+------+------+------+------+------+------+------+------+------+
+   0      1      5      7      12     14     16     18     20     21     23     24
+
+3) Process details:
+   +--------+------+------+----------+------+------+------+
+   | PID    |   AT |   BT | Priority |   CT |  TAT |   WT |
+   +--------+------+------+----------+------+------+------+
+   | P1     |    0 |    6 |        3 |   24 |   24 |   18 |
+   | P2     |    1 |    4 |        1 |    5 |    4 |    0 |
+   | P3     |    2 |    3 |        3 |   21 |   19 |   16 |
+   | P4     |    3 |    5 |        2 |   12 |    9 |    4 |
+   | P5     |    4 |    2 |        1 |    7 |    3 |    1 |
+   | P6     |    5 |    4 |        3 |   23 |   18 |   14 |
+   +--------+------+------+----------+------+------+------+
+
+4) Average Waiting Time    = 53 / 6 = 8.83
+5) Average Turnaround Time = 77 / 6 = 12.83

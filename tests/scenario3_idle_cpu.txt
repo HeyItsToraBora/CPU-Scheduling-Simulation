@@ -1,0 +1,29 @@
+# Scenario 3: different arrival times with idle periods
+# (nothing arrives before t=2, and nothing is ready between P3 finishing and P4 arriving at t=12).
+# Equal priorities: P2, P4 & P5 (priority 1), P1, P3 & P6 (priority 2).
+# Format: number of processes, then for each process: ID, AT, BT, Priority (one per line)
+6
+P1
+2
+4
+2
+P2
+3
+3
+1
+P3
+4
+2
+2
+P4
+12
+5
+1
+P5
+13
+3
+1
+P6
+14
+2
+2

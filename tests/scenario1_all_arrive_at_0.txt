@@ -1,0 +1,24 @@
+# Scenario 1: all processes arrive at time 0.
+# P1, P3 and P5 share priority 2 -> the tie-breaking algorithm decides their order.
+# Format: number of processes, then for each process: ID, AT, BT, Priority (one per line)
+5
+P1
+0
+5
+2
+P2
+0
+3
+1
+P3
+0
+8
+2
+P4
+0
+2
+3
+P5
+0
+4
+2
