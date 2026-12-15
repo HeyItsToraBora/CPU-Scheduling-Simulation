@@ -1,7 +1,5 @@
 # CPU Scheduling Simulation
 
-OS Final Project, Alexandria University, SIM, Spring 2026/2027.
-
 A Bash script that simulates **Priority Scheduling**. When processes have the **same priority**, a tie-breaking algorithm decides between them. You choose that algorithm when the program runs: **RR**, **SJF (non-preemptive)** or **SRTF (preemptive)**.
 
 ## Files
